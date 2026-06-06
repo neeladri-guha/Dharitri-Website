@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharitri — Pure Water, Pure Life</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#" class="logo">
+        
+        <span style="color: rgb(200, 17, 17); font-size: 3cap;"><strong>Dharitri</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#products" class="nav__link">Products</a></li>
+          <li><a href="#why-us" class="nav__link">Why Us</a></li>
+          <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn-icon" aria-label="Search" id="searchToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="btn-icon cart-btn" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#products" class="btn btn--primary btn--sm">Shop Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <input type="text" placeholder="Search products…" class="search-input" id="searchInput" />
+        <button class="search-close" id="searchClose">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__bubble hero__bubble--1"></div>
+      <div class="hero__bubble hero__bubble--2"></div>
+      <div class="hero__bubble hero__bubble--3"></div>
+      <div class="hero__ripple"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__content" data-animate="fade-up">
+        <span class="hero__badge">
+Trusted by Households, Businesses & Institutions
+</span>
+        <h1 class="hero__title">Drink Pure.<br /><em>Live Better.</em></h1>
+        <p class="hero__desc">Advanced water purification technology that removes 99.9% of contaminants — delivering crystal-clear, mineral-balanced water straight to your tap.</p>
+        <div class="hero__cta">
+          <a href="#products" class="btn btn--primary btn--lg">Explore Products</a>
+          <a href="#about" class="btn btn--outline btn--lg">Learn More</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="99.9">0</span><span class="stat__unit">%</span>
+            <span class="stat__label">Purity Rate</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="2">0</span><span class="stat__unit">M+</span>
+            <span class="stat__label">Happy Homes</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num" data-count="15">0</span><span class="stat__unit">+</span>
+            <span class="stat__label">Years of Trust</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__bottle">
+        <img
+        src="dharitri.png"
+        alt="Dharitri Packaged Drinking Water"
+        class="hero__bottle-img"
+    >
+      </div>
+              <!-- Bottle cap -->
+              <rect x="72" y="10" width="56" height="30" rx="8" fill="#0B6BAE"/>
+              <!-- Bottle neck -->
+              <path d="M80 40 L72 75 L128 75 L120 40 Z" fill="url(#bottleGrad)"/>
+              <!-- Bottle body -->
+              <path d="M62 75 Q45 100 45 160 L45 340 Q45 370 100 375 Q155 370 155 340 L155 160 Q155 100 138 75 Z" fill="url(#bottleGrad)"/>
+              <!-- Water fill -->
+              <path d="M47 180 Q45 100 62 80 L138 80 Q155 100 153 180 L153 340 Q153 368 100 372 Q47 368 47 340 Z" fill="url(#waterGrad)" opacity="0.85"/>
+              <!-- Label -->
+              <rect x="55" y="170" width="90" height="130" rx="10" fill="white" opacity="0.92"/>
+              <text x="100" y="210" text-anchor="middle" font-family="Playfair Display" font-size="14" font-weight="700" fill="#0B6BAE">Dharitri</text>
+              <text x="100" y="228" text-anchor="middle" font-family="DM Sans" font-size="8" fill="#5BC8F5">PURE DRINKING WATER</text>
+              <line x1="65" y1="240" x2="135" y2="240" stroke="#E0F4FF" stroke-width="1"/>
+              <text x="100" y="258" text-anchor="middle" font-family="DM Sans" font-size="7" fill="#0B6BAE">500 ml</text>
+              <text x="100" y="275" text-anchor="middle" font-family="DM Sans" font-size="6" fill="#6B9EBB">pH Balanced • BPA Free</text>
+              <!-- Shine -->
+              <path d="M68 90 Q78 160 74 310" stroke="white" stroke-width="6" stroke-linecap="round" opacity="0.3"/>
+              <defs>
+                <linearGradient id="bottleGrad" x1="45" y1="0" x2="155" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#A8DEFF"/>
+                  <stop offset="50%" stop-color="#D9F2FF"/>
+                  <stop offset="100%" stop-color="#7DC9F2"/>
+                </linearGradient>
+                <linearGradient id="waterGrad" x1="47" y1="180" x2="153" y2="380" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#5BC8F5" stop-opacity="0.7"/>
+                  <stop offset="100%" stop-color="#0B6BAE" stop-opacity="0.9"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="bottle-shadow"></div>
+          </div>
+          <!-- Floating badges
+          <div class="float-badge float-badge--1">
+           WHO Certified
+
+          </div>
+          <div class="float-badge float-badge--2">
+           BIS Certified
+
+          </div>
+          <div class="float-badge float-badge--3">
+            Quality Assured
+          </div>
+        </div>
+      </div>
+    </div> -->
+    <div class="hero__scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BAR ========== -->
+  <section class="trust-bar">
+    <div class="container trust-bar__inner">
+      <div class="trust-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>WHO & BIS Certified</span>
+      </div>
+      <div class="trust-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+        <span>24/7 Customer Support</span>
+      </div>
+      <div class="trust-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <span>Free Doorstep Delivery</span>
+      </div>
+      <div class="trust-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Pan-India Service Network</span>
+      </div>
+      <div class="trust-item">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span>1-Year Product Warranty</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__visual" data-animate="fade-right">
+        <div class="about__img-stack">
+          <div class="about__img about__img--back"></div>
+          <div class="about__img about__img--front">
+            <div class="about__img-text">
+              <strong>Since 2009</strong>
+              <span>Purifying lives across India</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__cert-row">
+          <span class="cert-badge">ISO 9001:2015</span>
+          <span class="cert-badge">BIS Certified</span>
+          <span class="cert-badge">WHO GMP</span>
+        </div>
+      </div>
+      <div class="about__content" data-animate="fade-left">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">15 Years of Pure Water Excellence</h2>
+        <p>Dharitri was founded with one mission: to make safe, clean drinking water accessible to every household. Our state-of-the-art purification plants use a 7-stage filtration process to deliver water that is not just safe, but genuinely refreshing.</p>
+        <p>From packaged mineral water to advanced RO water purifiers, we offer a complete hydration ecosystem backed by rigorous quality testing at every step.</p>
+        <div class="about__features">
+          <div class="about__feature">
+            <i class="fa-solid fa-flask"></i>
+
+            <div>
+              <strong>7-Stage Filtration</strong>
+              <span>Removes bacteria, viruses, heavy metals & TDS</span>
+            </div>
+          </div>
+          <div class="about__feature">
+            <i class="fa-solid fa-vial"></i>
+
+            <div>
+              <strong>Lab Tested Daily</strong>
+              <span>Every batch tested before dispatch</span>
+            </div>
+          </div>
+          <div class="about__feature">
+            <i class="fa-solid fa-leaf"></i>
+            <div>
+              <strong>Eco-Friendly Packaging</strong>
+              <span>100% recyclable BPA-free bottles</span>
+            </div>
+          </div>
+        </div>
+        <a href="#products" class="btn btn--primary">View Our Range</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Our Products</span>
+        <h2 class="section-title">Complete Water Solutions</h2>
+        <p class="section-sub">From 250ml pouches to industrial RO systems — we've got every hydration need covered.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="product-tabs" data-animate="fade-up">
+        <button class="tab-btn active" data-filter="all">All Products</button>
+        <button class="tab-btn" data-filter="packaged">Packaged Water</button>
+        <button class="tab-btn" data-filter="purifier">Water Purifiers</button>
+        <button class="tab-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-category="packaged" data-animate="fade-up">
+          <div class="product-card__badge">Best Seller</div>
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--bottle500"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(0)"><i class="fa-solid fa-eye"></i>
+              </button>
+              <button class="action-btn" title="Wishlist"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Packaged Water</span>
+            <h3 class="product-name">Dharitri 500ml Bottle</h3>
+            <p class="product-desc">pH balanced mineral water, 7-stage purified. Perfect for on-the-go hydration.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(1,248)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹15</span>
+                <span class="price-old">₹18</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="0" data-name="Dharitri 500ml Bottle" data-price="15">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="packaged" data-animate="fade-up">
+          <div class="product-card__badge product-card__badge--new">New</div>
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--bottle1l"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(1)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Packaged Water</span>
+            <h3 class="product-name">Dharitri 1L Premium</h3>
+            <p class="product-desc">Extra mineral-enriched water with enhanced electrolytes for active lifestyles.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(876)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹25</span>
+                <span class="price-old">₹30</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="1" data-name="Dharitri 1L Premium" data-price="25">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="packaged" data-animate="fade-up">
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--can20l"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(2)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Packaged Water</span>
+            <h3 class="product-name">Dharitri 20L Can</h3>
+            <p class="product-desc">Family-size reusable water can. Ideal for home & office dispensers.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(2,341)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹80</span>
+                <span class="price-old">₹100</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="2" data-name="Dharitri 20L Can" data-price="80">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="purifier" data-animate="fade-up">
+          <div class="product-card__badge product-card__badge--hot">Featured</div>
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--ro"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(3)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Water Purifier</span>
+            <h3 class="product-name">Dharitri RO-7 Purifier</h3>
+            <p class="product-desc">7-stage RO+UV+UF+TDS controller. Wall-mounted with 12L storage tank.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(3,102)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹8,999</span>
+                <span class="price-old">₹12,500</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="3" data-name="Dharitri RO-7 Purifier" data-price="8999">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="purifier" data-animate="fade-up">
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--uv"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(4)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Water Purifier</span>
+            <h3 class="product-name">Dharitri UV Shield</h3>
+            <p class="product-desc">Compact UV purifier for municipal water. Kills 99.9% bacteria & viruses.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(987)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹3,499</span>
+                <span class="price-old">₹4,999</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="4" data-name="Dharitri UV Shield" data-price="3499">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="accessories" data-animate="fade-up">
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--dispenser"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(5)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Accessories</span>
+            <h3 class="product-name">Smart Water Dispenser</h3>
+            <p class="product-desc">Hot & cold dispenser compatible with all 20L Dharitri cans. LED indicator.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(445)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹5,499</span>
+                <span class="price-old">₹7,000</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="5" data-name="Smart Water Dispenser" data-price="5499">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="accessories" data-animate="fade-up">
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--filter"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(6)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Accessories</span>
+            <h3 class="product-name">RO Membrane Filter Kit</h3>
+            <p class="product-desc">Annual replacement kit — includes pre-filter, RO membrane & post-carbon filter.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(612)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹1,299</span>
+                <span class="price-old">₹1,800</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="6" data-name="RO Membrane Filter Kit" data-price="1299">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="packaged" data-animate="fade-up">
+          <div class="product-card__img">
+            <div class="product-img-placeholder pi--pouch"></div>
+            <div class="product-card__actions">
+              <button class="action-btn" title="Quick View" onclick="openQuickView(7)">👁</button>
+              <button class="action-btn" title="Wishlist">♡</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-tag">Packaged Water</span>
+            <h3 class="product-name">Dharitri 200ml Pouch</h3>
+            <p class="product-desc">Economy drinking water pouches. Great for events, travel & bulk orders.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(4,560)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">₹3</span>
+                <span class="price-old">₹5</span>
+              </div>
+              <button class="btn btn--primary btn--sm add-to-cart" data-id="7" data-name="Dharitri 200ml Pouch" data-price="3">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="products__more" data-animate="fade-up">
+        <a href="#" class="btn btn--outline btn--lg">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Why Dharitri</span>
+        <h2 class="section-title">The Dharitri Difference</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Quality
+        </div>
+          <h3>Premium Quality</h3>
+          <p>Our multi-stage filtration surpasses international standards. Every drop is tested for 200+ parameters before it reaches you.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Efficiency
+        </div>
+          <h3>Fast Delivery</h3>
+          <p>Same-day delivery in major cities. Scheduled weekly subscriptions available for cans and pouches — never run out of water.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Safety
+        </div>
+          <h3>Trusted & Certified</h3>
+          <p>ISO, BIS, WHO GMP, FSSAI certified. Our manufacturing plant undergoes quarterly third-party audits for complete transparency.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Service
+        </div>
+          <h3>Annual Maintenance</h3>
+          <p>Free installation + AMC plans for purifiers. Our trained technicians cover 500+ cities with a 24-hour service guarantee.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Sustainability
+        </div>
+          <h3>Eco Conscious</h3>
+          <p>Recyclable packaging, water-efficient RO systems, and a bottle-return program. Purity for you — and for the planet.</p>
+        </div>
+        <div class="why-card" data-animate="fade-up">
+          <div class="why-card__icon">Value</div>
+          <h3>Best Value</h3>
+          <p>Competitive pricing with bulk and subscription discounts. EMI available on all purifiers. No hidden charges — ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="process section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Our Process</span>
+        <h2 class="section-title">7-Stage Purification</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">01</div>
+          <div class="step-icon">1</div>
+          <h4>Sediment Filter</h4>
+          <p>Removes dirt, sand & large particles</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">02</div>
+          <div class="step-icon">2</div>
+          <h4>Pre-Carbon</h4>
+          <p>Chlorine & organic compounds removed</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">03</div>
+          <div class="step-icon">3</div>
+          <h4>RO Membrane</h4>
+          <p>Heavy metals & dissolved solids filtered</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">04</div>
+          <div class="step-icon">4</div>
+          <h4>UV Sterilization</h4>
+          <p>99.9% bacteria & virus elimination</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">05</div>
+          <div class="step-icon">5</div>
+          <h4>UF Membrane</h4>
+          <p>Ultra-fine particle removal</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">06</div>
+          <div class="step-icon">6</div>
+          <h4>Mineral Dosing</h4>
+          <p>Essential minerals re-added</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-animate="fade-up">
+          <div class="step-num">07</div>
+          <div class="step-icon">7</div>
+          <h4>Final QC</h4>
+          <p>pH check & lab certification</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Customer Reviews</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card" data-animate="fade-up">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"We've been using Dharitri 20L cans for 3 years. The taste is consistently good and delivery is always on time. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div>
+              <strong>Rajesh Kumar</strong>
+              <span>Hyderabad</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate="fade-up">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Installed the RO-7 purifier last year. The water quality is amazing and the AMC service is very prompt. Best investment for my family."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Bengaluru</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate="fade-up">
+          <div class="testimonial-stars">★★★★☆</div>
+          <p>"We order pouches in bulk for our office of 50 people. Always fresh, affordable and the subscription model saves us a lot of time."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AM</div>
+            <div>
+              <strong>Arun Mehta</strong>
+              <span>Mumbai</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg"></div>
+    <div class="container cta-banner__inner" data-animate="fade-up">
+      <h2>Subscribe & Save Up to 20%</h2>
+      <p>Get your regular water supply delivered on schedule. Never worry about running out again.</p>
+      <div class="cta-banner__form">
+        <input type="email" placeholder="Enter your email to get started…" class="cta-input" />
+        <button class="btn btn--white btn--lg">Get Started</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info" data-animate="fade-right">
+        <span class="section-tag">Contact Us</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <p>Have questions about our products or need service? Our team is here to help.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">fa-phone
+            </span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">fa-envelope
+            </span>
+            <div>
+              <strong>Email</strong>
+              <span>support@dharitri.in</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">fa-location-dot
+            </span>
+            <div>
+              <strong>Head Office</strong>
+              <span>Plot 42, Industrial Area, Hyderabad – 500081</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">fa-clock</span>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon–Sat: 8:00 AM – 8:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" data-animate="fade-left" id="contactForm">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Full Name" required />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="4" placeholder="How can we help you?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <p class="form-success" id="formSuccess">Message submitted successfully.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--white">
+          
+          <span class="logo__text"><strong> Dharitri</strong></span>
+        </a>
+        <p>Purity. Trust. Sustainability. Serving India since 2009 with certified, lab-tested drinking water and purification solutions.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#">500ml Water Bottle</a></li>
+          <li><a href="#">1L Premium Bottle</a></li>
+          <li><a href="#">20L Water Can</a></li>
+          <li><a href="#">200ml Pouches</a></li>
+          <li><a href="#">RO Purifiers</a></li>
+          <li><a href="#">UV Purifiers</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Manufacturing Plant</a></li>
+          <li><a href="#">Certifications</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">CSR Initiatives</a></li>
+          <li><a href="#">Press & Media</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Service Request</a></li>
+          <li><a href="#">AMC Plans</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2025 Dharitri India Pvt. Ltd. All Rights Reserved.</span>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART DRAWER ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-drawer__items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span><i class="fa-solid fa-cart-shopping"></i></span>
+        <p>Your cart is empty</p>
+        <a href="#products" class="btn btn--primary btn--sm" id="cartShopLink">Shop Now</a>
+      </div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button class="btn btn--primary btn--full">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ========== QUICK VIEW MODAL ========== -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="quick-view-modal" id="quickViewModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+
+  <!-- ========== TOAST ========== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
